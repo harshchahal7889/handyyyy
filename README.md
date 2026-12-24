@@ -1,5 +1,4 @@
 # Handyy
-
 A web app to find, book and chat with verified local workers for everyday home repairs.
 
 ## Tech Stack
